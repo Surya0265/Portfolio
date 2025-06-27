@@ -1,17 +1,15 @@
-import React, { useEffect, useState } from 'react';
+import { useEffect, useState } from 'react';
 import { 
   Mail, 
   MapPin, 
   Linkedin, 
   Github, 
-  Globe, 
   GraduationCap, 
   Briefcase, 
   Code2, 
   Trophy, 
   Users,
   ExternalLink,
-  Download,
   ChevronDown,
   Star,
   Sparkles,
@@ -22,7 +20,6 @@ import {
 function App() {
   const [isVisible, setIsVisible] = useState<{ [key: string]: boolean }>({});
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
-  const [scrollY, setScrollY] = useState(0);
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -50,16 +47,10 @@ function App() {
       setMousePosition({ x: e.clientX, y: e.clientY });
     };
 
-    const handleScroll = () => {
-      setScrollY(window.scrollY);
-    };
-
     window.addEventListener('mousemove', handleMouseMove);
-    window.addEventListener('scroll', handleScroll);
 
     return () => {
       window.removeEventListener('mousemove', handleMouseMove);
-      window.removeEventListener('scroll', handleScroll);
     };
   }, []);
 
@@ -385,7 +376,7 @@ function App() {
         
         <div className="max-w-6xl mx-auto px-6 relative z-10">
           <div className={`transform transition-all duration-1000 ${isVisible.experience ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
-            <h2 className="text-5xl font-bold text-center mb-20 bg-gradient-to-r from-green-400 via-blue-500 to-purple-600 bg-clip-text text-transparent">
+            <h2 className="text-5xl font-bold text-center mb-20 bg-gradient-to-r from-green-400 via-blue-500 to-purple-600 bg-clip-text text-transparent leading-tight pb-4">
               Experience
             </h2>
             
@@ -462,7 +453,7 @@ function App() {
         
         <div className="max-w-6xl mx-auto px-6 relative z-10">
           <div className={`transform transition-all duration-1000 ${isVisible.projects ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
-            <h2 className="text-5xl font-bold text-center mb-20 bg-gradient-to-r from-pink-400 via-purple-500 to-blue-600 bg-clip-text text-transparent">
+            <h2 className="text-5xl font-bold text-center mb-20 bg-gradient-to-r from-pink-400 via-purple-500 to-blue-600 bg-clip-text text-transparent leading-tight pb-4">
               Featured Projects
             </h2>
             
@@ -484,9 +475,6 @@ function App() {
                       <div className="flex space-x-3">
                         <a href={project.links.repo} target="_blank" rel="noopener noreferrer" className="p-3 bg-gray-700/30 rounded-full hover:bg-gray-600/30 transition-all duration-500 transform hover:scale-110 hover:rotate-6">
                           <Github className="w-5 h-5 text-gray-300 hover:text-white" />
-                        </a>
-                        <a href={project.links.demo} target="_blank" rel="noopener noreferrer" className="p-3 bg-gray-700/30 rounded-full hover:bg-gray-600/30 transition-all duration-500 transform hover:scale-110 hover:rotate-6">
-                          <ExternalLink className="w-5 h-5 text-gray-300 hover:text-white" />
                         </a>
                       </div>
                     </div>
@@ -582,14 +570,14 @@ function App() {
         
         <div className="max-w-6xl mx-auto px-6 relative z-10">
           <div className={`transform transition-all duration-1000 ${isVisible.skills ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
-            <h2 className="text-5xl font-bold text-center mb-20 bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-600 bg-clip-text text-transparent">
+            <h2 className="text-5xl font-bold text-center mb-20 bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-600 bg-clip-text text-transparent leading-tight pb-2">
               Skills & Expertise
             </h2>
             
             <div className="grid md:grid-cols-2 gap-16">
               {/* Technical Skills */}
               <div className="space-y-8">
-                <h3 className="text-3xl font-semibold mb-8 text-gray-200 flex items-center space-x-3">
+                <h3 className="text-3xl font-semibold mb-12 text-gray-200 flex items-center space-x-3">
                   <Code2 className="w-8 h-8 text-cyan-400" />
                   <span>Technical Skills</span>
                 </h3>

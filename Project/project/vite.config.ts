@@ -5,7 +5,7 @@ import react from '@vitejs/plugin-react';
 export default defineConfig(({ command }) => ({
   plugins: [react()],
   // Set base path for GitHub Pages deployment
-  base: command === 'build' ? '/Portfolio Suryaprakash B/' : '/',
+  base: command === 'build' ? '/Portfolio/' : '/',
   optimizeDeps: {
     exclude: ['lucide-react'],
   },

@@ -85,7 +85,10 @@ function App() {
       description: 'Developed a real-time Retrieval-Augmented Generation (RAG) chatbot for college-related queries',
       tech: ['Python', 'Flask', 'LangChain', 'React'],
       award: 'Used by 500+ students',
-      links: { repo: '#', demo: '#' },
+      links: { 
+        repo: 'https://github.com/Students-Union-PSGTech/Kriya_Bot', 
+        demo: 'https://github.com/Students-Union-PSGTech/Kriya_Bot' 
+      },
       gradient: 'from-purple-600 via-pink-600 to-red-500'
     },
     {
@@ -93,7 +96,10 @@ function App() {
       description: 'Multi-modal deepfake detector using CNN, Wave2Vec, and BART. Real-time detection via upload or browser extension.',
       tech: ['Python', 'TensorFlow', 'React', 'Flask'],
       award: 'Ideathon Finalist (Team Lead)',
-      links: { repo: '#', demo: '#' },
+      links: { 
+        repo: 'https://github.com/Surya0265/RealEyes', 
+        demo: 'https://drive.google.com/file/d/198NL34Akxl9M9Z6RSeG2fJR-PozxVCgd/view?usp=sharing' 
+      },
       gradient: 'from-green-500 via-teal-600 to-blue-600'
     },
     {
@@ -101,7 +107,10 @@ function App() {
       description: 'Built a portal for class bookings, library records, and lost-and-found posts.',
       tech: ['Node.js', 'MongoDB', 'Excel'],
       award: 'Winner – NexTech Hackathon 2023',
-      links: { repo: '#', demo: '#' },
+      links: { 
+        repo: 'https://github.com/Surya0265/GitGud_1426_NexTech.git', 
+        demo: 'https://drive.google.com/file/d/1e_AVKvEAxlphp0tgRr43BrpdtdPAkkIH/view?usp=sharing' 
+      },
       gradient: 'from-blue-600 via-purple-600 to-pink-500'
     }
   ];
@@ -112,7 +121,8 @@ function App() {
       position: 'Winner',
       description: 'Developed a College Management System that won first place at Kriya, PSG Tech\'s flagship inter-college tech fest',
       icon: Trophy,
-      color: 'from-yellow-400 to-orange-500'
+      color: 'from-yellow-400 to-orange-500',
+      link: 'https://drive.google.com/file/d/1e_AVKvEAxlphp0tgRr43BrpdtdPAkkIH/view?usp=sharing'
     },
     {
       title: 'HackSphere 2025',
@@ -126,14 +136,16 @@ function App() {
       position: 'Finalist (Team Lead)',
       description: 'Led the team and was selected as Top 5 for the Real Eye deepfake detection system',
       icon: Zap,
-      color: 'from-blue-500 to-cyan-500'
+      color: 'from-blue-500 to-cyan-500',
+      link: 'https://drive.google.com/file/d/198NL34Akxl9M9Z6RSeG2fJR-PozxVCgd/view?usp=sharing'
     },
     {
       title: 'Problem Solving',
       position: '160+ Problems',
       description: 'Solved 160+ problems on LeetCode to strengthen algorithmic skills',
       icon: Code2,
-      color: 'from-green-500 to-emerald-600'
+      color: 'from-green-500 to-emerald-600',
+      link: 'https://leetcode.com/u/Suryaprakash0265'
     }
   ];
 
@@ -280,23 +292,7 @@ function App() {
               </a>
             </div>
 
-            <div className="flex justify-center space-x-8">
-              {[
-                { href: "mailto:suryaprakashb265@gmail.com", icon: Mail, color: "from-red-500/80 to-pink-600/80" },
-                { href: "https://linkedin.com/in/surya-prakash-b-347a02288", icon: Linkedin, color: "from-blue-600/80 to-blue-800/80" },
-                { href: "https://github.com/Surya0265", icon: Github, color: "from-gray-700/80 to-gray-900/80" },
-                { href: "https://suryaprakash.dev", icon: Globe, color: "from-green-500/80 to-emerald-600/80" }
-              ].map((social, index) => (
-                <a 
-                  key={index}
-                  href={social.href} 
-                  className={`group p-4 rounded-full bg-gradient-to-r ${social.color} shadow-lg hover:shadow-2xl transform hover:scale-110 hover:rotate-6 transition-all duration-700 backdrop-blur-sm`}
-                  style={{ animationDelay: `${index * 0.1}s` }}
-                >
-                  <social.icon className="w-7 h-7 text-white group-hover:animate-pulse" />
-                </a>
-              ))}
-            </div>
+            
           </div>
         </div>
 
@@ -486,10 +482,10 @@ function App() {
                         {project.title}
                       </h3>
                       <div className="flex space-x-3">
-                        <a href={project.links.repo} className="p-3 bg-gray-700/30 rounded-full hover:bg-gray-600/30 transition-all duration-500 transform hover:scale-110 hover:rotate-6">
+                        <a href={project.links.repo} target="_blank" rel="noopener noreferrer" className="p-3 bg-gray-700/30 rounded-full hover:bg-gray-600/30 transition-all duration-500 transform hover:scale-110 hover:rotate-6">
                           <Github className="w-5 h-5 text-gray-300 hover:text-white" />
                         </a>
-                        <a href={project.links.demo} className="p-3 bg-gray-700/30 rounded-full hover:bg-gray-600/30 transition-all duration-500 transform hover:scale-110 hover:rotate-6">
+                        <a href={project.links.demo} target="_blank" rel="noopener noreferrer" className="p-3 bg-gray-700/30 rounded-full hover:bg-gray-600/30 transition-all duration-500 transform hover:scale-110 hover:rotate-6">
                           <ExternalLink className="w-5 h-5 text-gray-300 hover:text-white" />
                         </a>
                       </div>
@@ -541,7 +537,7 @@ function App() {
               {achievements.map((achievement, index) => (
                 <div 
                   key={achievement.title}
-                  className="group bg-gradient-to-br from-gray-800/20 to-gray-900/20 p-10 rounded-3xl border border-gray-700/20 backdrop-blur-sm hover:border-yellow-500/30 transition-all duration-700 hover:shadow-2xl hover:shadow-yellow-500/5 transform hover:scale-105 cursor-pointer"
+                  className="group bg-gradient-to-br from-gray-800/20 to-gray-900/20 p-10 rounded-3xl border border-gray-700/20 backdrop-blur-sm hover:border-yellow-500/30 transition-all duration-700 hover:shadow-2xl hover:shadow-yellow-500/5 transform hover:scale-105 cursor-pointer relative"
                   style={{ animationDelay: `${index * 200}ms` }}
                 >
                   <div className="flex items-start space-x-6">
@@ -552,6 +548,17 @@ function App() {
                       <h3 className="text-2xl font-semibold text-gray-200 mb-2 group-hover:text-white transition-colors duration-500">{achievement.title}</h3>
                       <p className="text-yellow-400/90 font-medium text-lg mb-4">{achievement.position}</p>
                       <p className="text-gray-400 group-hover:text-gray-300 transition-colors duration-500 leading-relaxed">{achievement.description}</p>
+                      {achievement.link && (
+                        <a 
+                          href={achievement.link}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center space-x-2 mt-4 text-blue-400 hover:text-blue-300 transition-colors duration-300"
+                        >
+                          <ExternalLink className="w-4 h-4" />
+                          <span>View Certificate</span>
+                        </a>
+                      )}
                     </div>
                   </div>
                   
@@ -692,6 +699,8 @@ function App() {
                 <a 
                   key={index}
                   href={social.href} 
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className={`group p-6 bg-gradient-to-r ${social.color} rounded-full shadow-2xl hover:shadow-3xl transform hover:scale-110 hover:rotate-6 transition-all duration-700`}
                   style={{ animationDelay: `${index * 0.2}s` }}
                 >
@@ -721,7 +730,7 @@ function App() {
       </footer>
 
       {/* Custom CSS for smooth animations */}
-      <style jsx>{`
+      <style>{`
         @keyframes gradient-x {
           0%, 100% {
             background-size: 400% 400%;
@@ -735,10 +744,10 @@ function App() {
         .animate-gradient-x {
           animation: gradient-x 8s ease infinite;
         }
-        .bg-400\% {
+        .bg-400\\% {
           background-size: 400%;
         }
-        .hover\:scale-102:hover {
+        .hover\\:scale-102:hover {
           transform: scale(1.02);
         }
       `}</style>

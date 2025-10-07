@@ -1,13 +1,13 @@
 import { useEffect, useState } from 'react';
-import { 
-  Mail, 
-  MapPin, 
-  Linkedin, 
-  Github, 
-  GraduationCap, 
-  Briefcase, 
-  Code2, 
-  Trophy, 
+import {
+  Mail,
+  MapPin,
+  Linkedin,
+  Github,
+  GraduationCap,
+  Briefcase,
+  Code2,
+  Trophy,
   Users,
   ExternalLink,
   ChevronDown,
@@ -26,7 +26,7 @@ function App() {
       (entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
-            setIsVisible(prev => ({
+            setIsVisible((prev) => ({
               ...prev,
               [entry.target.id]: true
             }));
@@ -56,53 +56,61 @@ function App() {
 
   const technologies = [
     { name: 'C', color: 'from-blue-600 to-indigo-700' },
-    { name: 'C++', color: 'from-purple-500 to-pink-600' },
-    { name: 'Python', color: 'from-blue-400 to-yellow-500' },
-    { name: 'Java', color: 'from-red-500 to-orange-600' },
+    { name: 'Python', color: 'from-emerald-500 to-teal-600' },
+    { name: 'HTML', color: 'from-orange-500 to-red-500' },
+    { name: 'CSS', color: 'from-blue-400 to-purple-500' },
     { name: 'JavaScript', color: 'from-yellow-400 to-orange-500' },
-    { name: 'TypeScript', color: 'from-blue-500 to-blue-700' },
+    { name: 'Java', color: 'from-red-500 to-orange-600' },
     { name: 'React.js', color: 'from-cyan-400 to-blue-600' },
     { name: 'Node.js', color: 'from-green-400 to-green-600' },
     { name: 'Express.js', color: 'from-gray-600 to-gray-800' },
-    { name: 'Flask', color: 'from-gray-700 to-gray-900' },
+    { name: 'Flask', color: 'from-slate-600 to-slate-800' },
     { name: 'MongoDB', color: 'from-green-500 to-green-700' },
+    { name: 'PostgreSQL', color: 'from-sky-500 to-blue-700' },
     { name: 'MySQL', color: 'from-blue-600 to-indigo-700' },
     { name: 'Git', color: 'from-orange-500 to-red-600' }
   ];
 
   const projects = [
     {
+      title: 'Event Management System',
+      description: 'Managed event registrations, scheduling, teams, and feedback with secure role-based access.',
+      impact: 'Built RESTful APIs that streamlined user, club, and admin workflows end-to-end.',
+      tech: ['Node.js', 'PostgreSQL', 'React.js'],
+      gradient: 'from-blue-600 via-purple-600 to-pink-500',
+      links: {
+        repo: 'https://github.com/Surya0265'
+      }
+    },
+    {
+      title: 'Attendance Tracker',
+      description: 'Simplified meeting attendance for 200+ members with easy mark-and-update flows.',
+      impact: 'Delivered clear reporting dashboards that improved team visibility and follow-ups.',
+      tech: ['Node.js', 'MongoDB', 'React.js'],
+      gradient: 'from-emerald-500 via-green-500 to-teal-500',
+      links: {
+        repo: 'https://github.com/Surya0265'
+      }
+    },
+    {
+      title: 'Codopoly – Event Portal',
+      description: 'Designed a gamified registration and debugging challenge platform for campus events.',
+      impact: 'Crafted a responsive experience that kept participants engaged across devices.',
+      tech: ['React.js', 'Node.js', 'CSS', 'MongoDB'],
+      gradient: 'from-purple-600 via-pink-600 to-rose-500',
+      links: {
+        repo: 'https://github.com/Surya0265'
+      }
+    },
+    {
       title: 'RAG Chatbot',
-      description: 'Developed a real-time Retrieval-Augmented Generation (RAG) chatbot for college-related queries',
-      tech: ['Python', 'Flask', 'LangChain', 'React'],
-      award: 'Used by 500+ students',
-      links: { 
-        repo: 'https://github.com/Students-Union-PSGTech/Kriya_Bot', 
-        demo: 'https://github.com/Students-Union-PSGTech/Kriya_Bot' 
-      },
-      gradient: 'from-purple-600 via-pink-600 to-red-500'
-    },
-    {
-      title: 'The Real Eye: Deepfake Detection',
-      description: 'Multi-modal deepfake detector using CNN, Wave2Vec, and BART. Real-time detection via upload or browser extension.',
-      tech: ['Python', 'TensorFlow', 'React', 'Flask'],
-      award: 'Ideathon Finalist (Team Lead)',
-      links: { 
-        repo: 'https://github.com/Surya0265/RealEyes', 
-        demo: 'https://drive.google.com/file/d/198NL34Akxl9M9Z6RSeG2fJR-PozxVCgd/view?usp=sharing' 
-      },
-      gradient: 'from-green-500 via-teal-600 to-blue-600'
-    },
-    {
-      title: 'College Management System',
-      description: 'Built a portal for class bookings, library records, and lost-and-found posts.',
-      tech: ['Node.js', 'MongoDB', 'Excel'],
-      award: 'Winner – NexTech Hackathon 2023',
-      links: { 
-        repo: 'https://github.com/Surya0265/GitGud_1426_NexTech.git', 
-        demo: 'https://drive.google.com/file/d/1e_AVKvEAxlphp0tgRr43BrpdtdPAkkIH/view?usp=sharing' 
-      },
-      gradient: 'from-blue-600 via-purple-600 to-pink-500'
+      description: 'Developed a real-time Retrieval-Augmented Generation chatbot for student queries.',
+      impact: 'Enabled 24/7 support for event FAQs with contextual responses.',
+      tech: ['Python', 'Flask', 'LangChain'],
+      gradient: 'from-indigo-600 via-purple-600 to-blue-600',
+      links: {
+        repo: 'https://github.com/Students-Union-PSGTech/Kriya_Bot'
+      }
     }
   ];
 
@@ -110,7 +118,7 @@ function App() {
     {
       title: 'NexTech Hackathon 2023',
       position: 'Winner',
-      description: 'Developed a College Management System that won first place at Kriya, PSG Tech\'s flagship inter-college tech fest',
+      description: 'Led a team to first place at Kriya, PSG Tech’s tech fest, building an intelligent campus management platform.',
       icon: Trophy,
       color: 'from-yellow-400 to-orange-500',
       link: 'https://drive.google.com/file/d/1e_AVKvEAxlphp0tgRr43BrpdtdPAkkIH/view?usp=sharing'
@@ -118,25 +126,74 @@ function App() {
     {
       title: 'HackSphere 2025',
       position: 'Winner (Team Lead)',
-      description: 'Led a winning team at a 24-hour hackathon, building an intelligent health records and analysis platform',
+      description: 'Built an intelligent health records system that won the 24-hour hackathon among 150+ participants.',
       icon: Rocket,
       color: 'from-purple-500 to-pink-600'
     },
     {
       title: 'Ideathon Finalist',
-      position: 'Finalist (Team Lead)',
-      description: 'Led the team and was selected as Top 5 for the Real Eye deepfake detection system',
+      position: 'Top 5 / 200+ Teams',
+      description: 'Reached the finals leading a team that created a multi-modal deepfake detection solution.',
       icon: Zap,
       color: 'from-blue-500 to-cyan-500',
       link: 'https://drive.google.com/file/d/198NL34Akxl9M9Z6RSeG2fJR-PozxVCgd/view?usp=sharing'
+    }
+  ];
+
+  const education = [
+    {
+      title: 'B.E. Computer Science and Engineering (AI&ML)',
+      institution: 'PSG College of Technology',
+      period: 'Aug 2023 – Present',
+      location: 'Coimbatore, Tamil Nadu',
+      highlight: 'CGPA: 8.3 / 10 (up to 4th semester)',
+      icon: GraduationCap,
+      accent: 'from-blue-500/90 to-purple-500/90'
     },
     {
-      title: 'Problem Solving',
-      position: '160+ Problems',
-      description: 'Solved 160+ problems on LeetCode to strengthen algorithmic skills',
-      icon: Code2,
-      color: 'from-green-500 to-emerald-600',
-      link: 'https://leetcode.com/u/Suryaprakash0265'
+      title: 'HSC – 12th Grade',
+      institution: 'Nirmala Matha Convent Matric Hr. Sec. School',
+      period: 'May 2023',
+      location: 'Coimbatore, Tamil Nadu',
+      highlight: 'Percentage: 95.5%',
+      icon: Star,
+      accent: 'from-yellow-400/90 to-orange-500/90'
+    }
+  ];
+
+  const experiences = [
+    {
+      title: 'Technical Team Coordinator',
+      organization: 'Students Union – PSG Tech',
+      period: 'Jul 2024 – Present',
+      details: [
+        'Built a RAG-based chatbot adopted by 500+ students for events-related queries.',
+        'Automated e-certificate generation for 1,000+ students across 35+ events.'
+      ],
+      icon: Briefcase,
+      accent: 'from-blue-500/90 to-purple-500/90'
+    },
+    {
+      title: 'Associate Vertical Head (Publicity)',
+      organization: 'CSE Association – PSG Tech',
+      period: 'Jun 2024 – Present',
+      details: [
+        'Led publicity campaigns for flagship technical events to drive participation.',
+        'Planned and executed promotion strategies for smooth event delivery.'
+      ],
+      icon: Users,
+      accent: 'from-pink-500/90 to-rose-500/90'
+    },
+    {
+      title: 'Technical Team Member',
+      organization: 'GitHub Campus Club – PSG Tech',
+      period: 'Oct 2024 – Present',
+      details: [
+        'Helped organize Codopoly and Git Together, engaging 100+ students.',
+        'Supported event planning, content creation, and technical setup.'
+      ],
+      icon: Github,
+      accent: 'from-slate-600/90 to-slate-800/90'
     }
   ];
 
@@ -254,11 +311,11 @@ function App() {
             </div>
             
             <p className="text-xl md:text-2xl text-gray-400 mb-12 max-w-4xl mx-auto leading-relaxed">
-              Third-year CSE (AI&ML) student and passionate Full-Stack Developer experienced in building 
-              <span className="text-transparent bg-gradient-to-r from-green-300 to-blue-400 bg-clip-text font-semibold"> scalable and efficient web apps</span>. 
-              I bring strong problem-solving skills and love turning ideas into 
-              <span className="text-transparent bg-gradient-to-r from-purple-300 to-pink-400 bg-clip-text font-semibold"> real-world solutions</span>.
-              I'm eager to contribute to impactful projects and gain hands-on industry experience.
+              Pre-final-year CSE (AI&ML) student and passionate Full-Stack Developer experienced in building
+              <span className="text-transparent bg-gradient-to-r from-green-300 to-blue-400 bg-clip-text font-semibold"> scalable and efficient web applications</span>.
+              I bring strong problem-solving skills and love turning ideas into
+              <span className="text-transparent bg-gradient-to-r from-purple-300 to-pink-400 bg-clip-text font-semibold"> real-world solutions</span>,
+              and I'm eager to contribute to impactful projects while gaining hands-on industry experience.
             </p>
             
             <div className="flex flex-col sm:flex-row gap-6 justify-center items-center mb-16">
@@ -303,45 +360,41 @@ function App() {
               About Me
             </h2>
             
-            <div className="grid md:grid-cols-2 gap-16 items-center">
+            <div className="grid md:grid-cols-2 gap-16 items-start">
               <div className="space-y-8">
-                <h3 className="text-3xl font-semibold mb-8 text-gray-200 flex items-center space-x-3">
+                <h3 className="text-3xl font-semibold text-gray-200 flex items-center space-x-3">
                   <GraduationCap className="w-8 h-8 text-blue-400" />
                   <span>Education</span>
                 </h3>
-                
-                <div className="group bg-gradient-to-br from-gray-800/30 to-gray-900/30 p-8 rounded-3xl border border-gray-700/30 backdrop-blur-sm hover:border-blue-500/30 transition-all duration-700 hover:shadow-2xl hover:shadow-blue-500/5">
-                  <div className="flex items-start space-x-6">
-                    <div className="p-4 bg-gradient-to-r from-blue-500/80 to-purple-600/80 rounded-2xl group-hover:animate-pulse">
-                      <GraduationCap className="w-8 h-8 text-white" />
-                    </div>
-                    <div>
-                      <h4 className="text-xl font-semibold text-gray-200 mb-2">B.E. Computer Science and Engineering (AI&ML)</h4>
-                      <p className="text-blue-400 font-medium text-lg">PSG College of Technology</p>
-                      <p className="text-gray-400 mb-3">Aug 2023 – Present • Coimbatore</p>
-                      <div className="flex items-center space-x-2">
-                        <span className="text-gray-300 font-medium">CGPA:</span>
-                        <span className="text-2xl font-bold bg-gradient-to-r from-green-400 to-emerald-500 bg-clip-text text-transparent">8.3</span>
-                        <span className="text-gray-400">(up to 4th semester)</span>
+
+                <div id="education-timeline" className="relative pl-10 md:pl-14">
+                  <div
+                    className="absolute left-2 md:left-4 top-0 w-1 h-full bg-gradient-to-b from-blue-500/60 via-purple-500/60 to-pink-500/60 rounded-full origin-top"
+                    style={{ transform: isVisible['education-timeline'] ? 'scaleY(1)' : 'scaleY(0)', transition: 'transform 1.2s ease' }}
+                  />
+
+                  <div className="space-y-12">
+                    {education.map((item, index) => (
+                      <div
+                        key={item.title}
+                        id={`education-${index}`}
+                        className={`timeline-item relative pl-10 md:pl-14${isVisible[`education-${index}`] ? ' visible' : ''}`}
+                        style={{ transitionDelay: `${index * 0.15}s` }}
+                      >
+                        <div
+                          className={`absolute -left-[1.7rem] md:-left-[2.1rem] top-1.5 w-12 h-12 rounded-2xl bg-gradient-to-r ${item.accent} flex items-center justify-center shadow-2xl transition-all duration-700${isVisible[`education-${index}`] ? ' opacity-100 scale-100' : ' opacity-0 scale-75'}`}
+                        >
+                          <item.icon className="w-6 h-6 text-white" />
+                        </div>
+
+                        <h4 className="text-2xl font-semibold text-gray-200 mb-1">{item.title}</h4>
+                        <p className="text-blue-400 font-medium text-lg">{item.institution}</p>
+                        <p className="text-gray-400 mb-3">{item.period} • {item.location}</p>
+                        <p className="inline-block px-4 py-2 bg-gray-800/40 border border-blue-500/20 rounded-full text-sm text-gray-200">
+                          {item.highlight}
+                        </p>
                       </div>
-                    </div>
-                  </div>
-                </div>
-                
-                <div className="group bg-gradient-to-br from-gray-800/30 to-gray-900/30 p-8 rounded-3xl border border-gray-700/30 backdrop-blur-sm hover:border-purple-500/30 transition-all duration-700 hover:shadow-2xl hover:shadow-purple-500/5">
-                  <div className="flex items-start space-x-6">
-                    <div className="p-4 bg-gradient-to-r from-purple-500/80 to-pink-600/80 rounded-2xl group-hover:animate-pulse">
-                      <Star className="w-8 h-8 text-white" />
-                    </div>
-                    <div>
-                      <h4 className="text-xl font-semibold text-gray-200 mb-2">HSC - 12th Grade</h4>
-                      <p className="text-purple-400 font-medium text-lg">Nirmala Matha Convent Matric Hr. Sec. School</p>
-                      <p className="text-gray-400 mb-3">May 2023 • Coimbatore</p>
-                      <div className="flex items-center space-x-2">
-                        <span className="text-gray-300 font-medium">Percentage:</span>
-                        <span className="text-2xl font-bold bg-gradient-to-r from-yellow-400 to-orange-500 bg-clip-text text-transparent">95.5%</span>
-                      </div>
-                    </div>
+                    ))}
                   </div>
                 </div>
               </div>
@@ -380,67 +433,42 @@ function App() {
               Experience
             </h2>
             
-            <div className="space-y-12">
-              {[
-                {
-                  title: 'Technical Team Member',
-                  company: 'Students Union • PSG Tech',
-                  period: 'Aug 2024 – Present',
-                  points: [
-                    'Built a RAG-based chatbot used by 500+ students for college-related queries.',
-                    'Automated e-certificate generation for 1,000+ students across 35+ events, saving manual effort.'
-                  ],
-                  icon: Briefcase,
-                  gradient: 'from-blue-500/80 to-purple-600/80'
-                },
-                {
-                  title: 'Event Planning Team Member',
-                  company: 'CSE Association • PSG Tech',
-                  period: 'Oct 2024 – Present',
-                  points: [
-                    'Managed Code Rush and multiple technical events for 150+ participants; handled logistics and coordination.',
-                    'Contributed to planning and marketing efforts, ensuring seamless execution and high participant engagement.'
-                  ],
-                  icon: Users,
-                  gradient: 'from-purple-500/80 to-pink-600/80'
-                },
-                {
-                  title: 'Technical Team Member',
-                  company: 'GitHub Campus Club • PSG Tech',
-                  period: 'Oct 2024 – Present',
-                  points: [
-                    'Helped organize Codopoly and Git Together, engaging 100+ students in tech and community activities.',
-                    'Contributed to event planning, content creation, and tech setup for seamless delivery.'
-                  ],
-                  icon: Github,
-                  gradient: 'from-gray-600/80 to-gray-800/80'
-                }
-              ].map((exp, index) => (
-                <div 
-                  key={exp.title}
-                  className="group bg-gradient-to-br from-gray-800/20 to-gray-900/20 p-10 rounded-3xl border border-gray-700/20 backdrop-blur-sm hover:border-blue-500/30 transition-all duration-700 hover:shadow-2xl hover:shadow-blue-500/5 transform hover:scale-102"
-                  style={{ animationDelay: `${index * 200}ms` }}
-                >
-                  <div className="flex items-start space-x-6">
-                    <div className={`p-5 bg-gradient-to-r ${exp.gradient} rounded-2xl group-hover:animate-pulse shadow-lg`}>
-                      <exp.icon className="w-8 h-8 text-white" />
+            <div id="experience-timeline" className="relative pl-8 md:pl-12">
+              <div
+                className="absolute left-1 md:left-3 top-0 w-1 h-full bg-gradient-to-b from-green-400/70 via-blue-500/70 to-purple-500/70 rounded-full origin-top"
+                style={{ transform: isVisible['experience-timeline'] ? 'scaleY(1)' : 'scaleY(0)', transition: 'transform 1.2s ease' }}
+              />
+
+              <div className="space-y-12">
+                {experiences.map((experience, index) => (
+                  <div
+                    key={experience.title}
+                    id={`experience-${index}`}
+                    className={`timeline-item relative pl-12 md:pl-16 pr-4${isVisible[`experience-${index}`] ? ' visible' : ''}`}
+                    style={{ transitionDelay: `${index * 0.18}s` }}
+                  >
+                    <div
+                      className={`absolute -left-[1.65rem] md:-left-[2.25rem] top-1.5 w-12 h-12 rounded-2xl bg-gradient-to-r ${experience.accent} flex items-center justify-center shadow-2xl transition-all duration-700${isVisible[`experience-${index}`] ? ' opacity-100 scale-100' : ' opacity-0 scale-75'}`}
+                    >
+                      <experience.icon className="w-6 h-6 text-white" />
                     </div>
-                    <div className="flex-1">
-                      <h3 className="text-2xl font-semibold text-gray-200 mb-2 group-hover:text-white transition-colors duration-500">{exp.title}</h3>
-                      <p className="text-blue-400 font-medium text-lg mb-2">{exp.company}</p>
-                      <p className="text-gray-400 mb-6">{exp.period}</p>
+
+                    <div className="bg-gradient-to-br from-gray-800/30 to-gray-900/30 rounded-3xl border border-gray-700/20 backdrop-blur-sm p-8">
+                      <h3 className="text-2xl font-semibold text-gray-200 mb-1">{experience.title}</h3>
+                      <p className="text-blue-400 font-medium text-lg">{experience.organization}</p>
+                      <p className="text-gray-400 mb-5">{experience.period}</p>
                       <ul className="space-y-3">
-                        {exp.points.map((point, pointIndex) => (
-                          <li key={pointIndex} className="flex items-start space-x-3 text-gray-300 group-hover:text-gray-200 transition-colors duration-500">
-                            <Zap className="w-5 h-5 text-yellow-400/80 mt-0.5 flex-shrink-0" />
-                            <span>{point}</span>
+                        {experience.details.map((detail, detailIndex) => (
+                          <li key={detailIndex} className="flex items-start space-x-3 text-gray-300">
+                            <Sparkles className="w-5 h-5 text-amber-300/80 mt-0.5 flex-shrink-0" />
+                            <span>{detail}</span>
                           </li>
                         ))}
                       </ul>
                     </div>
                   </div>
-                </div>
-              ))}
+                ))}
+              </div>
             </div>
           </div>
         </div>
@@ -473,9 +501,16 @@ function App() {
                         {project.title}
                       </h3>
                       <div className="flex space-x-3">
-                        <a href={project.links.repo} target="_blank" rel="noopener noreferrer" className="p-3 bg-gray-700/30 rounded-full hover:bg-gray-600/30 transition-all duration-500 transform hover:scale-110 hover:rotate-6">
-                          <Github className="w-5 h-5 text-gray-300 hover:text-white" />
-                        </a>
+                        {project.links?.repo && (
+                          <a
+                            href={project.links.repo}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="p-3 bg-gray-700/30 rounded-full hover:bg-gray-600/30 transition-all duration-500 transform hover:scale-110 hover:rotate-6"
+                          >
+                            <Github className="w-5 h-5 text-gray-300 hover:text-white" />
+                          </a>
+                        )}
                       </div>
                     </div>
                     
@@ -492,10 +527,10 @@ function App() {
                         </span>
                       ))}
                     </div>
-                    
-                    <div className="flex items-center space-x-3">
-                      <Trophy className="w-6 h-6 text-yellow-400/80" />
-                      <span className="text-yellow-300/90 font-medium">{project.award}</span>
+
+                    <div className="flex items-start space-x-3">
+                      <Sparkles className="w-6 h-6 text-amber-300/80 mt-1" />
+                      <span className="text-amber-200/90 leading-relaxed">{project.impact}</span>
                     </div>
                   </div>
                   
@@ -737,6 +772,15 @@ function App() {
         }
         .hover\\:scale-102:hover {
           transform: scale(1.02);
+        }
+        .timeline-item {
+          opacity: 0;
+          transform: translateY(24px);
+          transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+        .timeline-item.visible {
+          opacity: 1;
+          transform: translateY(0);
         }
       `}</style>
     </div>

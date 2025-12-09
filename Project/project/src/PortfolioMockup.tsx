@@ -112,7 +112,7 @@ const PortfolioMockup = () => {
             <div className="mb-6 flex flex-col items-center">
               <SplitText
                 text="SURYAPRAKASH B"
-                className="text-5xl lg:text-7xl font-bold tracking-tight text-white leading-tight"
+                className="text-3xl sm:text-5xl lg:text-7xl font-bold tracking-tight text-white leading-tight whitespace-nowrap"
                 delay={50}
                 duration={0.6}
                 ease="power3.out"
@@ -135,7 +135,7 @@ const PortfolioMockup = () => {
               <motion.button
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                className="px-8 py-4 bg-blue-500 text-gray-100 font-bold rounded-sm hover:bg-blue-400 transition-colors flex items-center gap-2 shadow-[0_0_20px_rgba(59,130,246,0.3)]"
+                className="px-5 py-3 md:px-8 md:py-4 text-sm md:text-base bg-blue-500 text-gray-100 font-bold rounded-sm hover:bg-blue-400 transition-colors flex items-center gap-2 shadow-[0_0_20px_rgba(59,130,246,0.3)]"
                 onClick={() => document.getElementById('projects')?.scrollIntoView({ behavior: 'smooth' })}
               >
                 View Projects <ArrowRight size={18} />
@@ -143,7 +143,7 @@ const PortfolioMockup = () => {
               <motion.button
                 whileHover={{ scale: 1.05, backgroundColor: "rgba(255,255,255,0.05)" }}
                 whileTap={{ scale: 0.95 }}
-                className="px-8 py-4 border border-slate-700 text-slate-300 font-medium rounded-sm hover:border-slate-500 transition-colors"
+                className="px-5 py-3 md:px-8 md:py-4 text-sm md:text-base border border-slate-700 text-slate-300 font-medium rounded-sm hover:border-slate-500 transition-colors"
                 onClick={() => window.location.href = 'mailto:suryaprakashb265@gmail.com'}
               >
                 Contact Me
@@ -187,7 +187,7 @@ const PortfolioMockup = () => {
               <div className="absolute -inset-1 bg-gradient-to-r from-blue-500 to-purple-500 rounded-2xl blur opacity-25 group-hover:opacity-50 transition duration-500"></div>
               <div className="relative">
                 <img
-                  src="/gibli photo.png"
+                  src="/gibli%20photo.png"
                   alt="Suryaprakash B"
                   className="rounded-2xl w-full h-auto shadow-2xl border border-slate-700"
                 />

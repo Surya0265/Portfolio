@@ -71,7 +71,7 @@ const PortfolioMockup = () => {
       </nav>
 
       {/* Hero Section */}
-      <section className="min-h-screen pt-32 pb-20 px-6 relative flex items-center justify-center overflow-hidden">
+      <section className="min-h-screen pt-24 sm:pt-32 pb-20 px-6 relative flex items-start sm:items-center justify-center overflow-hidden">
         {/* Background Grid Scan */}
         <div className="absolute inset-0 z-0">
           <GridScan
@@ -89,7 +89,7 @@ const PortfolioMockup = () => {
           />
         </div>
 
-        <div className="max-w-7xl mx-auto flex flex-col items-center justify-center relative z-10 text-center">
+        <div className="max-w-7xl mx-auto flex flex-col items-center justify-center relative z-10 text-center mt-16 sm:mt-0">
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
@@ -187,7 +187,7 @@ const PortfolioMockup = () => {
               <div className="absolute -inset-1 bg-gradient-to-r from-blue-500 to-purple-500 rounded-2xl blur opacity-25 group-hover:opacity-50 transition duration-500"></div>
               <div className="relative">
                 <img
-                  src="/gibli%20photo.png"
+                  src="/gibli-photo.png"
                   alt="Suryaprakash B"
                   className="rounded-2xl w-full h-auto shadow-2xl border border-slate-700"
                 />

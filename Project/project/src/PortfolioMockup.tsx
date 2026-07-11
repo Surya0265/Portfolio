@@ -210,7 +210,7 @@ const PortfolioMockup = () => {
                 transition={{ delay: 0.4 }}
                 className="text-slate-300 text-lg leading-relaxed"
               >
-                I'm a <span className="text-blue-400 font-semibold">pre-final-year CSE (AI&ML) student</span> and a passionate Full-Stack Developer experienced in building scalable and efficient web applications.
+                I'm a <span className="text-blue-400 font-semibold">final-year CSE (AI&ML) student</span> and a passionate Full-Stack Developer experienced in building scalable and efficient web applications.
               </motion.p>
 
               <motion.p
@@ -306,6 +306,73 @@ const PortfolioMockup = () => {
         </div>
       </section> */}
 
+      {/* Internship Experience */}
+      <section id="internship" className="py-20 px-6 bg-[#020617]">
+        <div className="max-w-6xl mx-auto">
+          <motion.h2
+            initial={{ opacity: 0, x: -20 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            className="text-3xl font-bold text-white mb-16 flex items-center gap-4"
+          >
+            <span className="w-12 h-1 bg-blue-500 block shadow-[0_0_10px_rgba(59,130,246,0.5)]"></span>
+            Professional Experience
+          </motion.h2>
+
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="bg-slate-900/50 p-8 rounded-2xl border border-slate-800"
+          >
+            <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-8 gap-4">
+              <div>
+                <h3 className="text-2xl font-bold text-white flex items-center gap-2">
+                  <Code className="text-blue-500" /> Application Developer Intern
+                </h3>
+                <p className="text-lg text-blue-400 mt-1">Pricol Limited – Coimbatore</p>
+              </div>
+              <div className="flex flex-col gap-2 items-end">
+                <div className="text-slate-400 text-sm font-medium bg-slate-800/50 px-4 py-2 rounded-full border border-slate-700/50 w-fit">
+                  4 May 2026 – 3 July 2026
+                </div>
+                <a href="https://drive.google.com/file/d/1nkTrqofNCwW4AGFxRB7ebVsx0VWJz818/view?usp=sharing" target="_blank" rel="noreferrer" className="text-blue-400 hover:text-blue-300 text-sm font-medium flex items-center gap-1 transition-colors pr-2">
+                  <ExternalLink size={14} /> View Certificate
+                </a>
+              </div>
+            </div>
+
+            <div className="grid md:grid-cols-2 gap-6">
+              {/* Project 1 */}
+              <div className="bg-slate-800/30 p-6 rounded-xl border border-slate-700/50 hover:border-blue-500/30 transition-colors group">
+                <h4 className="text-xl font-bold text-slate-200 mb-3 group-hover:text-blue-300 transition-colors">Reimbursement Management System</h4>
+                <p className="text-slate-400 text-sm mb-4 leading-relaxed">
+                  Developed an enterprise reimbursement management system with role-based access control for Employees, HR, HR Head, Finance, and Admin, enabling automated claim submission, eligibility verification, multi-level approvals, audit logging, and email notifications.
+                </p>
+                <div className="flex flex-wrap gap-2">
+                  {['React.js', 'Laravel 11', 'MySQL'].map(tag => (
+                    <span key={tag} className="text-xs px-2 py-1 bg-blue-500/10 text-blue-300 rounded border border-blue-500/20">{tag}</span>
+                  ))}
+                </div>
+              </div>
+
+              {/* Project 2 */}
+              <div className="bg-slate-800/30 p-6 rounded-xl border border-slate-700/50 hover:border-blue-500/30 transition-colors group">
+                <h4 className="text-xl font-bold text-slate-200 mb-3 group-hover:text-blue-300 transition-colors">Intelligent OCR Invoice Processing</h4>
+                <p className="text-slate-400 text-sm mb-4 leading-relaxed">
+                  Built an AI-powered OCR invoice processing system that extracts structured data from digital PDFs and scanned invoices using PaddleOCR and PyMuPDF, enabling document validation and invoice management.
+                </p>
+                <div className="flex flex-wrap gap-2">
+                  {['React.js', 'FastAPI', 'Python', 'MySQL', 'PaddleOCR'].map(tag => (
+                    <span key={tag} className="text-xs px-2 py-1 bg-blue-500/10 text-blue-300 rounded border border-blue-500/20">{tag}</span>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </motion.div>
+        </div>
+      </section>
+
       {/* Experience & Education Timeline */}
       <section id="experience" className="py-32 bg-[#0f172a] relative overflow-hidden">
         <div className="max-w-5xl mx-auto px-6 relative z-10">
@@ -352,7 +419,7 @@ const PortfolioMockup = () => {
               icon={<GraduationCap size={18} />}
             >
               <div className="mt-4">
-                <p className="text-slate-400 text-sm">Currently pursuing. Gaining deep knowledge in AI, ML, and Full Stack Development.</p>
+                <p className="text-slate-400 text-sm">Currently pursuing (CGPA: 8.22/10). Gaining deep knowledge in AI, ML, and Full Stack Development.</p>
               </div>
             </TimelineNode>
 
@@ -364,7 +431,7 @@ const PortfolioMockup = () => {
               icon={<Github size={18} />}
             >
               <div className="mt-4">
-                <p className="text-slate-400 text-sm">Helped organize Codopoly and Git Together, engaging 100+ students. Contributed to event planning, content creation, and tech setup.</p>
+                <p className="text-slate-400 text-sm">Helped organize Git Wars and Git Together, engaging 100+ students through technical community events.</p>
               </div>
             </TimelineNode>
 
@@ -376,7 +443,7 @@ const PortfolioMockup = () => {
               icon={<Megaphone size={18} />}
             >
               <div className="mt-4">
-                <p className="text-slate-400 text-sm">Led publicity campaigns for flagship technical events. Contributed to planning and promotion strategies to ensure successful execution.</p>
+                <p className="text-slate-400 text-sm">Led publicity initiatives and coordinated promotional strategies for flagship technical events of the association.</p>
               </div>
             </TimelineNode>
 
@@ -388,7 +455,7 @@ const PortfolioMockup = () => {
               icon={<Terminal size={18} />}
             >
               <div className="flex flex-col gap-3 mt-4">
-                <p className="text-slate-400 text-sm">Built a RAG-based chatbot used by 500+ students for college events-related queries. Automated e-certificate generation for 1,000+ students across 35+ events.</p>
+                <p className="text-slate-400 text-sm">Built AI-powered solutions including a RAG based chatbot with LangChain and Vector DB integration impacting 500+ students.</p>
               </div>
             </TimelineNode>
 
@@ -409,7 +476,30 @@ const PortfolioMockup = () => {
             Project Matrix
           </motion.h2>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {/* Project 2 */}
+            <ProjectCard
+              title="Microservice-Based EMS"
+              subtitle="Event Management System"
+              icon={<Calendar size={24} />}
+              tags={['Express.js', 'MongoDB', 'React.js', 'TypeScript']}
+              delay={0.2}
+              link="https://csea.psgtech.ac.in/"
+            >
+              <p className="text-slate-400 text-sm mt-4">Engineered event-related services serving 1,000+ users with secure authentication and role-based access control. Designed REST APIs for event workflows.</p>
+            </ProjectCard>
+            {/* Project 3 */}
+            <ProjectCard
+              title="Kural AI"
+              subtitle="Offline Edge AI Emotional Companion"
+              icon={<MessageSquare size={24} />}
+              tags={['React Native', 'SQLite', 'Qwen 2.5 SLM', 'QLoRA']}
+              delay={0.3}
+              link="https://github.com/Surya0265/KuralAI"
+            >
+              <p className="text-slate-400 text-sm mt-4">Built a fully offline Edge AI emotional companion providing personalized guidance. Fine-tuned a lightweight SLM and integrated it into a mobile app with on-device inference.</p>
+            </ProjectCard>
             {/* Project 1 */}
             <ProjectCard
               title="CareerNav"
@@ -422,41 +512,9 @@ const PortfolioMockup = () => {
               <p className="text-slate-400 text-sm mt-4">Built a platform for career timeline planning with personalized job and learning recommendations. Integrated AI-driven modules for career planning.</p>
             </ProjectCard>
 
-            {/* Project 2 */}
-            <ProjectCard
-              title="Event Management System"
-              subtitle="Role-based Event Platform"
-              icon={<Calendar size={24} />}
-              tags={['Node.js', 'PostgreSQL', 'React.js', 'TypeScript']}
-              delay={0.2}
-              link="https://github.com/Surya0265/EMS"
-            >
-              <p className="text-slate-400 text-sm mt-4">Managed event registrations, scheduling, teams, and feedback with secure role-based access. Built RESTful APIs supporting multiple user roles.</p>
-            </ProjectCard>
+            
 
-            {/* Project 3 */}
-            <ProjectCard
-              title="Attendance Tracker"
-              subtitle="Meeting Attendance System"
-              icon={<Database size={24} />}
-              tags={['Node.js', 'MongoDB', 'React.js']}
-              delay={0.3}
-              link="https://github.com/Students-Union-PSGTech/Attendance-Tracker-backend"
-            >
-              <p className="text-slate-400 text-sm mt-4">Built an attendance tracker to help vertical heads mark and update meeting attendance for 200+ members. Provided clear attendance reports.</p>
-            </ProjectCard>
-
-            {/* Project 4 */}
-            <ProjectCard
-              title="RAG Chatbot"
-              subtitle="Real-time Student Query Bot"
-              icon={<MessageSquare size={24} />}
-              tags={['Python', 'Flask', 'LangChain']}
-              delay={0.4}
-              link="https://github.com/Students-Union-PSGTech/Kriya_Bot"
-            >
-              <p className="text-slate-400 text-sm mt-4">Developed a real-time Retrieval-Augmented Generation (RAG) chatbot for student queries.</p>
-            </ProjectCard>
+            
           </div>
         </div>
       </section>
@@ -481,9 +539,13 @@ const PortfolioMockup = () => {
               viewport={{ once: true }}
               transition={{ duration: 0.5 }}
               whileHover={{ y: -5 }}
-              className="bg-gradient-to-br from-slate-900/80 to-slate-800/40 p-6 rounded-2xl border border-slate-800/50 hover:border-yellow-500/40 transition-all duration-300 group"
+              onClick={() => window.open('https://drive.google.com/file/d/1e_AVKvEAxlphp0tgRr43BrpdtdPAkkIH/view?usp=sharing', '_blank')}
+              className="bg-gradient-to-br from-slate-900/80 to-slate-800/40 p-6 rounded-2xl border border-slate-800/50 hover:border-yellow-500/40 transition-all duration-300 group cursor-pointer"
             >
-              <Trophy className="text-yellow-500 mb-4 group-hover:text-yellow-400 transition-colors" size={32} />
+              <div className="flex justify-between items-start mb-4">
+                <Trophy className="text-yellow-500 group-hover:text-yellow-400 transition-colors" size={32} />
+                <ExternalLink size={16} className="text-slate-600 group-hover:text-yellow-400 transition-colors" />
+              </div>
               <h3 className="text-lg font-bold text-white mb-2 group-hover:text-yellow-300 transition-colors">NexTech Hackathon 2023 Winner</h3>
               <p className="text-slate-400 text-sm">1st Place at Kriya, PSG Tech's Tech Fest (300+ participants).</p>
             </motion.div>
@@ -494,9 +556,13 @@ const PortfolioMockup = () => {
               viewport={{ once: true }}
               transition={{ delay: 0.1, duration: 0.5 }}
               whileHover={{ y: -5 }}
-              className="bg-gradient-to-br from-slate-900/80 to-slate-800/40 p-6 rounded-2xl border border-slate-800/50 hover:border-yellow-500/40 transition-all duration-300 group"
+              onClick={() => window.open('https://drive.google.com/file/d/1u_adJTrJNIIwyTIAYVeTiWNOtBtCeo8p/view?usp=sharing', '_blank')}
+              className="bg-gradient-to-br from-slate-900/80 to-slate-800/40 p-6 rounded-2xl border border-slate-800/50 hover:border-yellow-500/40 transition-all duration-300 group cursor-pointer"
             >
-              <Trophy className="text-yellow-500 mb-4 group-hover:text-yellow-400 transition-colors" size={32} />
+              <div className="flex justify-between items-start mb-4">
+                <Trophy className="text-yellow-500 group-hover:text-yellow-400 transition-colors" size={32} />
+                <ExternalLink size={16} className="text-slate-600 group-hover:text-yellow-400 transition-colors" />
+              </div>
               <h3 className="text-lg font-bold text-white mb-2 group-hover:text-yellow-300 transition-colors">HackSphere 2025 Winner</h3>
               <p className="text-slate-400 text-sm">Led a team to win a 24-hour hackathon with 150+ participants, designing an intelligent health records system.</p>
             </motion.div>
@@ -507,9 +573,13 @@ const PortfolioMockup = () => {
               viewport={{ once: true }}
               transition={{ delay: 0.2, duration: 0.5 }}
               whileHover={{ y: -5 }}
-              className="bg-gradient-to-br from-slate-900/80 to-slate-800/40 p-6 rounded-2xl border border-slate-800/50 hover:border-purple-500/40 transition-all duration-300 group"
+              onClick={() => window.open('https://drive.google.com/file/d/198NL34Akxl9M9Z6RSeG2fJR-PozxVCgd/view?usp=sharing', '_blank')}
+              className="bg-gradient-to-br from-slate-900/80 to-slate-800/40 p-6 rounded-2xl border border-slate-800/50 hover:border-purple-500/40 transition-all duration-300 group cursor-pointer"
             >
-              <Award className="text-purple-500 mb-4 group-hover:text-purple-400 transition-colors" size={32} />
+              <div className="flex justify-between items-start mb-4">
+                <Award className="text-purple-500 group-hover:text-purple-400 transition-colors" size={32} />
+                <ExternalLink size={16} className="text-slate-600 group-hover:text-purple-400 transition-colors" />
+              </div>
               <h3 className="text-lg font-bold text-white mb-2 group-hover:text-purple-300 transition-colors">Ideathon Finalist</h3>
               <p className="text-slate-400 text-sm">Reached Top 5 among 200+ teams (Team Lead).</p>
             </motion.div>
@@ -534,25 +604,25 @@ const PortfolioMockup = () => {
             <SkillColumn
               title="Languages"
               icon={<Code size={18} />}
-              skills={['C', 'Python', 'HTML', 'JavaScript', 'Java']}
+              skills={['Python', 'C', 'C++', 'Java', 'JavaScript']}
               delay={0}
             />
             <SkillColumn
               title="Frameworks"
               icon={<Layers size={18} />}
-              skills={['React.js', 'Node.js', 'Express.js', 'Flask']}
+              skills={['React.js', 'Express.js', 'Flask', 'Laravel', 'FastAPI', 'React Native']}
               delay={0.1}
             />
             <SkillColumn
               title="Databases & Tools"
               icon={<Database size={18} />}
-              skills={['MongoDB', 'MySQL', 'Git']}
+              skills={['MongoDB', 'MySQL', 'SQLite', 'Git', 'GitHub']}
               delay={0.2}
             />
             <SkillColumn
               title="Core Concepts"
               icon={<Cpu size={18} />}
-              skills={['OS', 'DBMS', 'OOPS', 'DSA']}
+              skills={['Full Stack Dev', 'OOPS', 'OS', 'DBMS', 'DSA']}
               delay={0.3}
             />
           </div>
